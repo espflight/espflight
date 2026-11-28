@@ -1,6 +1,6 @@
 # ESPFlight
 
-**Open platform for learning, building, experimenting with, and developing ESP-based drones.**
+**An open-source platform for learning, building, and developing drones.**
 
 **Learn. Build. Fly.**
 
@@ -12,12 +12,14 @@ ESPFlight is designed for enthusiasts, students, educators, Makers, developers, 
 
 ## Start with ESPFlight v1.0
 
-The current validated platform baseline is:
+The documented platform compatibility baseline is:
 
 - **ESPFlight Firmware v1.0.0**
 - **ESPFlight Hardware Reference v1.0**
 - **ESPFlight Application v1.0.0**
-- **ESPFlight Protocol 2**
+- **ESPFlight Protocol (EFP)**
+
+The firmware and hardware release records are separate from application availability. The Android release had no attached APK or checksum when checked on 29 November 2026. Follow the build guide's installation and safety prerequisites; do not proceed to flight without validation.
 
 For the shortest official path from hardware to first controlled flight, see:
 
@@ -29,9 +31,13 @@ ESPFlight consists of:
 
 * [Open-source flight firmware](https://github.com/espflight/firmware)
 * [Open hardware reference designs](https://github.com/espflight/hardware)
-* [ESPFlight Application](https://github.com/espflight/application) for configuration and control
+* [ESPFlight Application](https://github.com/espflight/application) — proprietary companion app for configuration and control
 * [Documentation and build guides](https://espflight.com/docs/)
-* A foundation for custom ESP-based drone development
+The firmware, hardware and application are the three operational components; documentation is the fourth component and supports all three.
+
+## Communication
+
+ESPFlight Protocol (EFP) is the communication interface between the companion app and compatible flight firmware over local Wi-Fi. Its name is independent of internal compatibility values. Use a private, trusted network; the reference control and telemetry transport is not encrypted or authenticated against hostile clients on the same network. See the [documentation](https://espflight.com/docs/) for the integration requirements.
 
 ## Open by Design
 
