@@ -2,7 +2,7 @@
 
 ## Official Definition
 
-ESPFlight is an open platform for learning, building, experimenting with, and developing ESP-based drones.
+ESPFlight is an open-source platform for learning, building, and developing drones.
 
 It brings together open-source flight firmware, open hardware reference designs, documentation, and the ESPFlight Application to provide a practical foundation for creating and exploring ESP-based drone systems.
 
@@ -31,13 +31,15 @@ ESPFlight provides a common foundation consisting of:
 
 * Open-source flight firmware
 * Open hardware reference designs
-* ESPFlight Application for configuration and control
+* ESPFlight Application — proprietary companion app for configuration and control
 * Documentation and build guides
-* A foundation for custom ESP-based drone development
+Documentation is the fourth component and supports learning, building and testing across the three operational components. ESPFlight Protocol (EFP) connects compatible flight firmware and the companion application over local Wi-Fi. The reference hardware supplies the physical sensor and motor interfaces.
 
 The components are designed to work together while remaining flexible enough for users to modify, extend, and adapt their own projects.
 
 ## Open by Design
+
+Open-source status applies to the firmware and open hardware design under their respective licenses. Documentation has its own license; the companion application is proprietary, and ESPFlight branding is governed separately.
 
 ESPFlight is intended to be a foundation rather than a closed ecosystem.
 
@@ -71,7 +73,7 @@ The broader philosophy remains to learn from working systems, build real hardwar
 
 ## Official One-Line Description
 
-**ESPFlight is an open platform for learning, building, experimenting with, and developing ESP-based drones.**
+**ESPFlight is an open-source platform for learning, building, and developing drones.**
 
 ## Official Short Description
 
